@@ -4,7 +4,7 @@
 
 Bu dal (`buildstest`), CloudStream 3 için derlenmiş **TEST AMAÇLI** eklenti paketlerini (`.cs3`) ve eklenti manifest dosyasını (`plugins.json`) barındırır.
 
-### 🕒 Son Güncelleme: 19 Kasım 2026
+### 🕒 Son Güncelleme: 1 Aralık 2026
 ---
 
 </div>

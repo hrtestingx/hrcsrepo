@@ -129,14 +129,14 @@
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRStream.cs3",
         "status": 1,
-        "version": 5,
+        "version": 6,
         "name": "HR Stream",
         "internalName": "HRStream",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Stream - Toplu Canlı Yayın Kaynakları",
-        "fileSize": 69919,
+        "fileSize": 76940,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -145,7 +145,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsstream.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-12b6e774ae8099b1624363ba4fe2cbff13199070677533fc681264a20ef4f398"
+        "fileHash": "sha256-2acd7c6373af98d543dbe6e0fd11ff3dbffa9d9468f83210bf8e5f3e383bdd69"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRMovies.cs3",
