@@ -47,14 +47,14 @@
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRAnime.cs3",
         "status": 1,
-        "version": 10,
+        "version": 11,
         "name": "HR Anime",
         "internalName": "HRAnime",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Anime - Toplu Türkçe Anime Kaynakları",
-        "fileSize": 254344,
+        "fileSize": 256070,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -63,7 +63,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsanime.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-f3eb2a712448e740be6814b1d39e74ccf4ea8cf814680d62db0528ecc8cf33ee"
+        "fileHash": "sha256-2f21197a1b1e2b81e6a7841ef68ba41a0eba5f3c81deb8b8ea92bb0955274c9a"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRKids.cs3",
