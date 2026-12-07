@@ -2,14 +2,14 @@
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRAsianDrama.cs3",
         "status": 1,
-        "version": 8,
+        "version": 9,
         "name": "HR AsianDrama",
         "internalName": "HRAsianDrama",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR AsianDrama - Toplu Kaynak",
-        "fileSize": 164460,
+        "fileSize": 174115,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -20,19 +20,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsasiandrama.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-82fa216899163de9c262a434da71f976568d6e92286698b8742a6a5e284e6b0f"
+        "fileHash": "sha256-a77cba7a98ac8ba9ac317a89b84a2e8f0dd987f2aa4a89fbf44913038f2b14a9"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRShortDrama.cs3",
         "status": 1,
-        "version": 10,
+        "version": 11,
         "name": "HR ShortDrama",
         "internalName": "HRShortDrama",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR ShortDrama - Toplu Kısa Dizi & Drama Kaynakları",
-        "fileSize": 175130,
+        "fileSize": 182090,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -42,19 +42,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsshortdrama.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-b9b35fcba3cd60cf0f5f39bd519e24ae35f7a69587f76cf685f5390b4d37da61"
+        "fileHash": "sha256-c3c83869cfaa8308e1161dacdb9cc5b842a83ff88de565e3ea30a28e6ba9e467"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRAnime.cs3",
         "status": 1,
-        "version": 6,
+        "version": 7,
         "name": "HR Anime",
         "internalName": "HRAnime",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Anime - Toplu Türkçe Anime Kaynakları",
-        "fileSize": 216541,
+        "fileSize": 250288,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -63,19 +63,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsanime.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-d9f72c8929baafa0348763a25c8216b1e615a41364661baa0f617e4a85bf7dc4"
+        "fileHash": "sha256-20a94187a56bbc4e5e5e8578d649b2b89c2dab8d4fd10da3bd1a458da35435c3"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRKids.cs3",
         "status": 1,
-        "version": 6,
+        "version": 7,
         "name": "HR Kids",
         "internalName": "HRKids",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Kids - Toplu Çizgi Film, Animasyon & Çocuk İçerikleri",
-        "fileSize": 72931,
+        "fileSize": 81891,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -84,12 +84,12 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcskids.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-f6220ce397116bd9dcda4f34f42dbdf65999e8425c48f011a57df7b6d45f476b"
+        "fileHash": "sha256-f8f2017823d9a138ad99d5d74c0698fcb09b95244acc16692496d6dd5e642f20"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRLive.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "HR Live",
         "internalName": "HRLive",
         "authors": [
@@ -104,19 +104,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcslive.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-70eb3da33e8c31c0e6376f6f63356fdfc8b56c8801ae93003f6ba5091fced3e4"
+        "fileHash": "sha256-7553028ea80ba7d1b843b21fb594e04336dfed656f7162ac5683497de0196daa"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRSeries.cs3",
         "status": 1,
-        "version": 7,
+        "version": 8,
         "name": "HR Series",
         "internalName": "HRSeries",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Series - Toplu Dizi Kaynakları",
-        "fileSize": 374063,
+        "fileSize": 394813,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -124,7 +124,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsseries.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-c86369c269ab6789905d48cdbae46e08d9e0af300767b372dc3b295656ca8f19"
+        "fileHash": "sha256-1313e3c2c53f4a0e67ec4388132a1709835ca1dfaf16aa38fbd2346eff4363cb"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRStream.cs3",
@@ -136,7 +136,7 @@
             "hrtestingx"
         ],
         "description": "HR Stream - Toplu Canlı Yayın Kaynakları",
-        "fileSize": 76940,
+        "fileSize": 87843,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -145,19 +145,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsstream.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-2acd7c6373af98d543dbe6e0fd11ff3dbffa9d9468f83210bf8e5f3e383bdd69"
+        "fileHash": "sha256-98dd6c12fb1598c280b51243c6ed73547c5519d34f9d4ed6b282e366c189d0f8"
     },
     {
         "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/buildstest/HRMovies.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "HR Movies",
         "internalName": "HRMovies",
         "authors": [
             "hrtestingx"
         ],
         "description": "HR Movies - Toplu Film Kaynakları",
-        "fileSize": 208566,
+        "fileSize": 222845,
         "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
         "language": "tr",
         "tvTypes": [
@@ -166,6 +166,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsmovies.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-30d636f96ff842fb8833416132610917fa7bf1b81316ce34ac3d1e55a650221c"
+        "fileHash": "sha256-2ca0620d426da9c425dd07e3c5de00cf602336a710ec33d663fda9e01e2a8e0d"
     }
 ]
