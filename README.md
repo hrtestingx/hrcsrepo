@@ -77,13 +77,14 @@ hrcsrepo
 Gelişmiş video oynatıcı entegrasyonları, doğrudan HLS (m3u8) akışları, Türkçe altyazı, dublaj, yerli dizi ve belgesel arşivi ile çoklu sunucu desteği sunar.
 
 <details>
-<summary><b>Dahili Kaynaklar (20)</b></summary>
+<summary><b>Dahili Kaynaklar (21)</b></summary>
 <br/>
 
 - [BelgeselX](https://belgeselx.com) *(Belgesel Arşivi)*
 - [Ddizi](https://www.ddizi.tel) *(Yerli Dizi)*
 - [DiziBox](https://www.dizibox.live)
 - [DiziBoxİzle](https://diziboxizle.com)
+- [DiziBoxum](https://diziboxum.com)
 - [Diziİzle](https://diziizle3.biz)
 - [DiziLab](https://dizilab.cc)
 - [DiziLife](https://dizi89.life)
@@ -114,7 +115,7 @@ Yerli ve yabancı sinema, 1080p Full HD yüksek çözünürlük, doğrudan HLS a
 <summary><b>Dahili Kaynaklar (13)</b></summary>
 <br/>
 
-- [720izle](https://hd720pizle.com)
+- [720izle](https://hdfull720pizle.com)
 - [BombaFilm](https://bombafilm.com)
 - [DiziFilmİzle](https://dizifilmizle.to)
 - [FilmEkseni](https://filmekseni.pro)
@@ -124,7 +125,7 @@ Yerli ve yabancı sinema, 1080p Full HD yüksek çözünürlük, doğrudan HLS a
 - [HDFilmCehennemi](https://hdfilmcehennemi.nl)
 - [JetFilmİzle](https://jetfilmizle.eu)
 - [KültFilmler](https://kultfilmler.net)
-- [LiderFilm](https://liderfilmizle.vip)
+- [LiderFilm](https://liderfilmizle.vip) *(Pasif)*
 - [SetFilmİzle](https://www.setfilmizle.ltd)
 - [Webteizle](https://webteizle.info)
 
@@ -145,7 +146,7 @@ Gelişmiş video oynatıcı entegrasyonları, doğrudan HLS akışları ve çokl
 - [AniArşiv](https://aniarsiv.com)
 - [AnimeciX](https://animecix.tv)
 - [AnimPow](https://animpow.com) *(Pasif)*
-- [Anizium](https://anizium.co)
+- [Anizium](https://anizium.co) *(Pasif)*
 - [Anizm](https://anizm.com.tr)
 - [Asya Animeleri](https://asyaanimeleri.top)
 - [Deokwave](https://deokwave.com) *(Pasif)*
